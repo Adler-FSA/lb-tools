@@ -1,17 +1,17 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-28T13:37:42Z",
+  "generated_at": "2026-11-28T14:12:53Z",
   "source_status": {
     "esma-casp": {
       "status": "available",
-      "last_success": "2026-11-27T15:05:42Z",
-      "records": 409,
+      "last_success": "2026-11-28T14:12:53Z",
+      "records": 415,
       "dataset": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv"
     },
     "esma-non-compliant": {
       "status": "available",
-      "last_success": "2026-11-27T15:05:42Z",
-      "records": 217,
+      "last_success": "2026-11-28T14:12:53Z",
+      "records": 218,
       "dataset": "https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv"
     },
     "bafin-warnings": {
@@ -390225,7 +390225,7 @@
       ]
     },
     {
-      "id": "esma-casp-138e0cd266317e-328",
+      "id": "esma-casp-138e0cd266317e-333",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -390279,7 +390279,7 @@
       ]
     },
     {
-      "id": "esma-casp-23004a5df58665-216",
+      "id": "esma-casp-23004a5df58665-220",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -390307,7 +390307,7 @@
       ]
     },
     {
-      "id": "esma-casp-ecb7f02f57f0cc-367",
+      "id": "esma-casp-ecb7f02f57f0cc-372",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -390336,7 +390336,7 @@
       ]
     },
     {
-      "id": "esma-casp-3465636f466d2c-389",
+      "id": "esma-casp-3465636f466d2c-395",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -390389,7 +390389,7 @@
       ]
     },
     {
-      "id": "esma-casp-8b22c2be87b6bb-248",
+      "id": "esma-casp-8b22c2be87b6bb-253",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -390417,7 +390417,7 @@
       ]
     },
     {
-      "id": "esma-casp-8b66b25cc89f7d-340",
+      "id": "esma-casp-8b66b25cc89f7d-345",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -390471,6 +390471,32 @@
       ]
     },
     {
+      "id": "esma-casp-46eaae22e845ed-394",
+      "source_id": "esma-casp",
+      "region": "EU",
+      "type": "register",
+      "status": "authorized",
+      "name": "Altery Connect EU B.V.",
+      "aliases": [],
+      "domains": [
+        "altery.com"
+      ],
+      "authority": "Netherlands Authority for the Financial Markets (AFM)",
+      "country": "NL",
+      "date": "",
+      "title": "ESMA MiCA – autorisierter CASP",
+      "summary_de": "Eintrag im offiziellen ESMA-MiCA-Register autorisierter Crypto-Asset Service Provider.",
+      "summary_en": "Entry in the official ESMA MiCA register of authorised crypto-asset service providers.",
+      "source_url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica",
+      "source_dataset": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv",
+      "withdrawal_date": "",
+      "match_terms": [
+        "Altery Connect EU B.V.",
+        "Altery Connect EU B.V.",
+        "altery.com"
+      ]
+    },
+    {
       "id": "esma-casp-dbec469a4f7f8b-57",
       "source_id": "esma-casp",
       "region": "EU",
@@ -390496,7 +390522,7 @@
       ]
     },
     {
-      "id": "esma-casp-f558e3f5f0e161-370",
+      "id": "esma-casp-f558e3f5f0e161-375",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -390580,7 +390606,7 @@
       ]
     },
     {
-      "id": "esma-casp-d74b962714740c-250",
+      "id": "esma-casp-d74b962714740c-255",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -390634,7 +390660,7 @@
       ]
     },
     {
-      "id": "esma-casp-7e4fbdc773b9df-198",
+      "id": "esma-casp-7e4fbdc773b9df-202",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -390660,7 +390686,7 @@
       ]
     },
     {
-      "id": "esma-casp-c4bd966385fbe3-329",
+      "id": "esma-casp-c4bd966385fbe3-334",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -390688,7 +390714,7 @@
       ]
     },
     {
-      "id": "esma-casp-94d67564464472-334",
+      "id": "esma-casp-94d67564464472-339",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -390714,7 +390740,7 @@
       ]
     },
     {
-      "id": "esma-casp-05fec6536cbd8e-364",
+      "id": "esma-casp-05fec6536cbd8e-369",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -390740,7 +390766,7 @@
       ]
     },
     {
-      "id": "esma-casp-cefd42d9634951-317",
+      "id": "esma-casp-cefd42d9634951-322",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -390822,7 +390848,7 @@
       ]
     },
     {
-      "id": "esma-casp-ea02cbada5143b-286",
+      "id": "esma-casp-ea02cbada5143b-291",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -390848,7 +390874,7 @@
       ]
     },
     {
-      "id": "esma-casp-9cbbfaf91f8c3b-200",
+      "id": "esma-casp-9cbbfaf91f8c3b-204",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -390876,7 +390902,7 @@
       ]
     },
     {
-      "id": "esma-casp-b6ec20c62c02ba-294",
+      "id": "esma-casp-b6ec20c62c02ba-299",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -390928,7 +390954,7 @@
       ]
     },
     {
-      "id": "esma-casp-f275fd8213adc0-315",
+      "id": "esma-casp-f275fd8213adc0-320",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -390956,7 +390982,7 @@
       ]
     },
     {
-      "id": "esma-casp-481742b27fff65-231",
+      "id": "esma-casp-481742b27fff65-236",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -390984,7 +391010,7 @@
       ]
     },
     {
-      "id": "esma-casp-d28eb3d9bd6deb-393",
+      "id": "esma-casp-d28eb3d9bd6deb-399",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -391009,7 +391035,7 @@
       ]
     },
     {
-      "id": "esma-casp-73bd81094c05c6-213",
+      "id": "esma-casp-73bd81094c05c6-217",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -391037,7 +391063,7 @@
       ]
     },
     {
-      "id": "esma-casp-5f2f792a8a19a4-258",
+      "id": "esma-casp-5f2f792a8a19a4-263",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -391093,7 +391119,7 @@
       ]
     },
     {
-      "id": "esma-casp-ee6ae2ea6b4fe8-357",
+      "id": "esma-casp-ee6ae2ea6b4fe8-362",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -391121,7 +391147,7 @@
       ]
     },
     {
-      "id": "esma-casp-41869b003f5df8-395",
+      "id": "esma-casp-41869b003f5df8-401",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -391149,7 +391175,7 @@
       ]
     },
     {
-      "id": "esma-casp-0395248359b969-265",
+      "id": "esma-casp-0395248359b969-270",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -391177,7 +391203,7 @@
       ]
     },
     {
-      "id": "esma-casp-bb005009c0ffec-299",
+      "id": "esma-casp-bb005009c0ffec-304",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -391203,7 +391229,7 @@
       ]
     },
     {
-      "id": "esma-casp-558bc59d28552d-203",
+      "id": "esma-casp-558bc59d28552d-207",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -391231,7 +391257,7 @@
       ]
     },
     {
-      "id": "esma-casp-f4a6be2f08bcc4-320",
+      "id": "esma-casp-f4a6be2f08bcc4-325",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -391285,7 +391311,7 @@
       ]
     },
     {
-      "id": "esma-casp-1c03472f68d58a-378",
+      "id": "esma-casp-1c03472f68d58a-383",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -391311,7 +391337,7 @@
       ]
     },
     {
-      "id": "esma-casp-444815b487ad6c-379",
+      "id": "esma-casp-444815b487ad6c-384",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -391391,7 +391417,7 @@
       ]
     },
     {
-      "id": "esma-casp-369d97109e531f-388",
+      "id": "esma-casp-369d97109e531f-393",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -391417,7 +391443,7 @@
       ]
     },
     {
-      "id": "esma-casp-bc0882f6d14fa5-225",
+      "id": "esma-casp-bc0882f6d14fa5-230",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -391445,7 +391471,7 @@
       ]
     },
     {
-      "id": "esma-casp-a2e0fbacffdad1-361",
+      "id": "esma-casp-a2e0fbacffdad1-366",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -391473,7 +391499,7 @@
       ]
     },
     {
-      "id": "esma-casp-87488450f6e8b0-312",
+      "id": "esma-casp-87488450f6e8b0-317",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -391501,7 +391527,7 @@
       ]
     },
     {
-      "id": "esma-casp-73904d7bf0ee5b-219",
+      "id": "esma-casp-73904d7bf0ee5b-224",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -391529,7 +391555,7 @@
       ]
     },
     {
-      "id": "esma-casp-afd78092034c45-369",
+      "id": "esma-casp-afd78092034c45-374",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -391555,7 +391581,7 @@
       ]
     },
     {
-      "id": "esma-casp-3f42b9023bb576-332",
+      "id": "esma-casp-3f42b9023bb576-337",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -391583,7 +391609,7 @@
       ]
     },
     {
-      "id": "esma-casp-bd26e5e9105be8-324",
+      "id": "esma-casp-bd26e5e9105be8-329",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -391611,7 +391637,7 @@
       ]
     },
     {
-      "id": "esma-casp-823279417d0897-255",
+      "id": "esma-casp-823279417d0897-260",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -391641,7 +391667,7 @@
       ]
     },
     {
-      "id": "esma-casp-84c2e07fc5e9fc-344",
+      "id": "esma-casp-84c2e07fc5e9fc-349",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -391669,7 +391695,7 @@
       ]
     },
     {
-      "id": "esma-casp-3769aafd658492-235",
+      "id": "esma-casp-3769aafd658492-240",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -391697,7 +391723,7 @@
       ]
     },
     {
-      "id": "esma-casp-ae0ae444b588a3-380",
+      "id": "esma-casp-ae0ae444b588a3-385",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -391725,7 +391751,7 @@
       ]
     },
     {
-      "id": "esma-casp-1fa35c220b50d1-374",
+      "id": "esma-casp-1fa35c220b50d1-379",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -391805,7 +391831,7 @@
       ]
     },
     {
-      "id": "esma-casp-5ea04d5bf362b3-337",
+      "id": "esma-casp-5ea04d5bf362b3-342",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -391833,7 +391859,7 @@
       ]
     },
     {
-      "id": "esma-casp-d329f7bfb8b7e5-243",
+      "id": "esma-casp-d329f7bfb8b7e5-248",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -391859,7 +391885,7 @@
       ]
     },
     {
-      "id": "esma-casp-6b343ee90e5a27-321",
+      "id": "esma-casp-6b343ee90e5a27-326",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -391915,7 +391941,7 @@
       ]
     },
     {
-      "id": "esma-casp-c83d508b4e1a75-368",
+      "id": "esma-casp-c83d508b4e1a75-373",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -392021,7 +392047,7 @@
       ]
     },
     {
-      "id": "esma-casp-89702fa7538fc2-224",
+      "id": "esma-casp-89702fa7538fc2-229",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -392047,7 +392073,7 @@
       ]
     },
     {
-      "id": "esma-casp-b217c7e7a4ff4b-206",
+      "id": "esma-casp-b217c7e7a4ff4b-210",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -392075,7 +392101,7 @@
       ]
     },
     {
-      "id": "esma-casp-59ab1c7ffe1281-348",
+      "id": "esma-casp-59ab1c7ffe1281-353",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -392129,7 +392155,7 @@
       ]
     },
     {
-      "id": "esma-casp-d7bbd436b9ce94-260",
+      "id": "esma-casp-d7bbd436b9ce94-265",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -392183,7 +392209,7 @@
       ]
     },
     {
-      "id": "esma-casp-8e4353b3feb8d1-202",
+      "id": "esma-casp-8e4353b3feb8d1-206",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -392211,7 +392237,7 @@
       ]
     },
     {
-      "id": "esma-casp-7a7aa82349b021-296",
+      "id": "esma-casp-7a7aa82349b021-301",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -392237,7 +392263,7 @@
       ]
     },
     {
-      "id": "esma-casp-2160125ff3f724-355",
+      "id": "esma-casp-2160125ff3f724-360",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -392265,7 +392291,7 @@
       ]
     },
     {
-      "id": "esma-casp-b072e1e54f8e8e-385",
+      "id": "esma-casp-b072e1e54f8e8e-390",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -392301,7 +392327,7 @@
       ]
     },
     {
-      "id": "esma-casp-2cb5a33366bcf0-282",
+      "id": "esma-casp-2cb5a33366bcf0-287",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -392329,7 +392355,7 @@
       ]
     },
     {
-      "id": "esma-casp-0d65d4e06e0364-236",
+      "id": "esma-casp-0d65d4e06e0364-241",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -392357,7 +392383,7 @@
       ]
     },
     {
-      "id": "esma-casp-6c4c7339d518b3-384",
+      "id": "esma-casp-6c4c7339d518b3-389",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -392385,7 +392411,7 @@
       ]
     },
     {
-      "id": "esma-casp-58008a2ae34707-311",
+      "id": "esma-casp-58008a2ae34707-316",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -392441,7 +392467,7 @@
       ]
     },
     {
-      "id": "esma-casp-5a627664573a29-313",
+      "id": "esma-casp-5a627664573a29-318",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -392497,7 +392523,7 @@
       ]
     },
     {
-      "id": "esma-casp-4bac8357e6e391-238",
+      "id": "esma-casp-4bac8357e6e391-243",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -392525,7 +392551,7 @@
       ]
     },
     {
-      "id": "esma-casp-c57e4acef2c04c-194",
+      "id": "esma-casp-c57e4acef2c04c-198",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -392553,7 +392579,7 @@
       ]
     },
     {
-      "id": "esma-casp-dee6303af82653-275",
+      "id": "esma-casp-dee6303af82653-280",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -392606,7 +392632,7 @@
       ]
     },
     {
-      "id": "esma-casp-5b54c110fe41b0-377",
+      "id": "esma-casp-5b54c110fe41b0-382",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -392634,7 +392660,7 @@
       ]
     },
     {
-      "id": "esma-casp-ea7861c48744d4-217",
+      "id": "esma-casp-ea7861c48744d4-222",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -392662,7 +392688,7 @@
       ]
     },
     {
-      "id": "esma-casp-49b06dce1a6ed7-227",
+      "id": "esma-casp-49b06dce1a6ed7-232",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -392714,7 +392740,7 @@
       ]
     },
     {
-      "id": "esma-casp-48d6f26da647f9-232",
+      "id": "esma-casp-48d6f26da647f9-237",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -392816,7 +392842,7 @@
       ]
     },
     {
-      "id": "esma-casp-4f36486e634ae3-276",
+      "id": "esma-casp-4f36486e634ae3-281",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -392842,7 +392868,7 @@
       ]
     },
     {
-      "id": "esma-casp-90f73fce965fdc-285",
+      "id": "esma-casp-90f73fce965fdc-290",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -392870,7 +392896,7 @@
       ]
     },
     {
-      "id": "esma-casp-128ac4a3b0ef55-322",
+      "id": "esma-casp-128ac4a3b0ef55-327",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -392898,7 +392924,7 @@
       ]
     },
     {
-      "id": "esma-casp-846ac836796f52-209",
+      "id": "esma-casp-846ac836796f52-213",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -392926,7 +392952,7 @@
       ]
     },
     {
-      "id": "esma-casp-76fe103f54ba2d-208",
+      "id": "esma-casp-76fe103f54ba2d-212",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -393008,7 +393034,7 @@
       ]
     },
     {
-      "id": "esma-casp-ce296b7a6e5c6a-287",
+      "id": "esma-casp-ce296b7a6e5c6a-292",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -393036,7 +393062,7 @@
       ]
     },
     {
-      "id": "esma-casp-eb68e006218ff1-383",
+      "id": "esma-casp-eb68e006218ff1-388",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -393090,7 +393116,7 @@
       ]
     },
     {
-      "id": "esma-casp-3705093d3c6654-346",
+      "id": "esma-casp-3705093d3c6654-351",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -393118,7 +393144,7 @@
       ]
     },
     {
-      "id": "esma-casp-34e29e89c1db5e-222",
+      "id": "esma-casp-34e29e89c1db5e-227",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -393146,7 +393172,7 @@
       ]
     },
     {
-      "id": "esma-casp-a856f83ad18a0d-372",
+      "id": "esma-casp-a856f83ad18a0d-377",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -393226,7 +393252,7 @@
       ]
     },
     {
-      "id": "esma-casp-5866b1ddafb3e5-237",
+      "id": "esma-casp-5866b1ddafb3e5-242",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -393360,7 +393386,7 @@
       ]
     },
     {
-      "id": "esma-casp-5b454586a287d6-264",
+      "id": "esma-casp-5b454586a287d6-269",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -393416,7 +393442,7 @@
       ]
     },
     {
-      "id": "esma-casp-e99022d4b1c931-386",
+      "id": "esma-casp-e99022d4b1c931-391",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -393523,7 +393549,7 @@
       ]
     },
     {
-      "id": "esma-casp-06a63bc835b128-207",
+      "id": "esma-casp-06a63bc835b128-211",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -393577,7 +393603,7 @@
       ]
     },
     {
-      "id": "esma-casp-464c7a35a15c09-262",
+      "id": "esma-casp-464c7a35a15c09-267",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -393633,7 +393659,7 @@
       ]
     },
     {
-      "id": "esma-casp-ba6bcdeebaa9e6-375",
+      "id": "esma-casp-ba6bcdeebaa9e6-380",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -393717,7 +393743,7 @@
       ]
     },
     {
-      "id": "esma-casp-7421d0b4506e45-356",
+      "id": "esma-casp-7421d0b4506e45-361",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -393745,7 +393771,7 @@
       ]
     },
     {
-      "id": "esma-casp-2aa44419e18e68-354",
+      "id": "esma-casp-2aa44419e18e68-359",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -393827,7 +393853,7 @@
       ]
     },
     {
-      "id": "esma-casp-071c30c5b5d889-373",
+      "id": "esma-casp-071c30c5b5d889-378",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -393879,7 +393905,7 @@
       ]
     },
     {
-      "id": "esma-casp-acb75ac8c0616a-253",
+      "id": "esma-casp-acb75ac8c0616a-258",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -393907,7 +393933,7 @@
       ]
     },
     {
-      "id": "esma-casp-ef3eb34e826050-228",
+      "id": "esma-casp-ef3eb34e826050-233",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -393935,7 +393961,7 @@
       ]
     },
     {
-      "id": "esma-casp-debb606012aa1c-371",
+      "id": "esma-casp-debb606012aa1c-376",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -393961,7 +393987,7 @@
       ]
     },
     {
-      "id": "esma-casp-58666199ed7875-214",
+      "id": "esma-casp-58666199ed7875-218",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -393989,7 +394015,7 @@
       ]
     },
     {
-      "id": "esma-casp-11ba355e4ac242-404",
+      "id": "esma-casp-11ba355e4ac242-410",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -394017,7 +394043,7 @@
       ]
     },
     {
-      "id": "esma-casp-9cfd56e9a7e3ed-403",
+      "id": "esma-casp-9cfd56e9a7e3ed-409",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -394075,7 +394101,7 @@
       ]
     },
     {
-      "id": "esma-casp-682cf1052ca0ee-233",
+      "id": "esma-casp-682cf1052ca0ee-238",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -394103,7 +394129,7 @@
       ]
     },
     {
-      "id": "esma-casp-4ef4e72c2768ee-407",
+      "id": "esma-casp-4ef4e72c2768ee-413",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -394131,7 +394157,7 @@
       ]
     },
     {
-      "id": "esma-casp-035bbe6ca03561-391",
+      "id": "esma-casp-035bbe6ca03561-397",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -394182,7 +394208,7 @@
       ]
     },
     {
-      "id": "esma-casp-aca8ebadc9b930-298",
+      "id": "esma-casp-aca8ebadc9b930-303",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -394208,7 +394234,7 @@
       ]
     },
     {
-      "id": "esma-casp-811c14ca159783-249",
+      "id": "esma-casp-811c14ca159783-254",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -394236,7 +394262,7 @@
       ]
     },
     {
-      "id": "esma-casp-e73f01e89e8311-338",
+      "id": "esma-casp-e73f01e89e8311-343",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -394290,7 +394316,7 @@
       ]
     },
     {
-      "id": "esma-casp-7b7bd73ec9678f-405",
+      "id": "esma-casp-7b7bd73ec9678f-411",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -394318,7 +394344,7 @@
       ]
     },
     {
-      "id": "esma-casp-2a6c4905d4155a-343",
+      "id": "esma-casp-2a6c4905d4155a-348",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -394346,7 +394372,7 @@
       ]
     },
     {
-      "id": "esma-casp-34d7c0ebd691e9-400",
+      "id": "esma-casp-34d7c0ebd691e9-406",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -394374,7 +394400,7 @@
       ]
     },
     {
-      "id": "esma-casp-b5411dfb255ca4-192",
+      "id": "esma-casp-b5411dfb255ca4-196",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -394403,7 +394429,7 @@
       ]
     },
     {
-      "id": "esma-casp-abe5645439b24d-341",
+      "id": "esma-casp-abe5645439b24d-346",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -394456,7 +394482,7 @@
       ]
     },
     {
-      "id": "esma-casp-d353b5b0a45eb7-223",
+      "id": "esma-casp-d353b5b0a45eb7-228",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -394536,7 +394562,7 @@
       ]
     },
     {
-      "id": "esma-casp-f093ab4229509e-290",
+      "id": "esma-casp-f093ab4229509e-295",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -394564,7 +394590,7 @@
       ]
     },
     {
-      "id": "esma-casp-3048817ec66eb5-234",
+      "id": "esma-casp-3048817ec66eb5-239",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -394592,7 +394618,7 @@
       ]
     },
     {
-      "id": "esma-casp-e031a968c88381-363",
+      "id": "esma-casp-e031a968c88381-368",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -394620,7 +394646,7 @@
       ]
     },
     {
-      "id": "esma-casp-bbb56c8717e786-331",
+      "id": "esma-casp-bbb56c8717e786-336",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -394648,7 +394674,7 @@
       ]
     },
     {
-      "id": "esma-casp-b4d9e7416c0ab2-289",
+      "id": "esma-casp-b4d9e7416c0ab2-294",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -394676,7 +394702,7 @@
       ]
     },
     {
-      "id": "esma-casp-871eb52bd65e91-267",
+      "id": "esma-casp-871eb52bd65e91-272",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -394756,7 +394782,7 @@
       ]
     },
     {
-      "id": "esma-casp-37ffb8a06c8b9a-251",
+      "id": "esma-casp-37ffb8a06c8b9a-256",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -394784,7 +394810,7 @@
       ]
     },
     {
-      "id": "esma-casp-af7f6ed50ec074-401",
+      "id": "esma-casp-af7f6ed50ec074-407",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -394889,7 +394915,7 @@
       ]
     },
     {
-      "id": "esma-casp-0faaa5354dfc67-397",
+      "id": "esma-casp-0faaa5354dfc67-403",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -394917,7 +394943,7 @@
       ]
     },
     {
-      "id": "esma-casp-9390d9f6129eaf-266",
+      "id": "esma-casp-9390d9f6129eaf-271",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -394945,7 +394971,7 @@
       ]
     },
     {
-      "id": "esma-casp-51cb8b697c8956-398",
+      "id": "esma-casp-51cb8b697c8956-404",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -394973,7 +394999,7 @@
       ]
     },
     {
-      "id": "esma-casp-772bf91251a48d-279",
+      "id": "esma-casp-772bf91251a48d-284",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -395049,7 +395075,7 @@
       ]
     },
     {
-      "id": "esma-casp-d84240fbb8e4b6-212",
+      "id": "esma-casp-d84240fbb8e4b6-216",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -395126,7 +395152,7 @@
       ]
     },
     {
-      "id": "esma-casp-d8ad9a6d6d9af0-195",
+      "id": "esma-casp-d8ad9a6d6d9af0-199",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -395208,7 +395234,7 @@
       ]
     },
     {
-      "id": "esma-casp-7e4d1dd26386cd-392",
+      "id": "esma-casp-7e4d1dd26386cd-398",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -395233,7 +395259,7 @@
       ]
     },
     {
-      "id": "esma-casp-b0091e151292d9-302",
+      "id": "esma-casp-b0091e151292d9-307",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -395289,7 +395315,7 @@
       ]
     },
     {
-      "id": "esma-casp-b429fe203b6a87-242",
+      "id": "esma-casp-b429fe203b6a87-247",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -395399,7 +395425,7 @@
       ]
     },
     {
-      "id": "esma-casp-2236cfc5cf61f0-205",
+      "id": "esma-casp-2236cfc5cf61f0-209",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -395427,7 +395453,7 @@
       ]
     },
     {
-      "id": "esma-casp-8fa3e7e38c6a03-221",
+      "id": "esma-casp-8fa3e7e38c6a03-226",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -395481,7 +395507,7 @@
       ]
     },
     {
-      "id": "esma-casp-0458d44ae57a3b-271",
+      "id": "esma-casp-0458d44ae57a3b-276",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -395509,7 +395535,7 @@
       ]
     },
     {
-      "id": "esma-casp-3c01c396c4f98a-353",
+      "id": "esma-casp-3c01c396c4f98a-358",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -395537,7 +395563,7 @@
       ]
     },
     {
-      "id": "esma-casp-539e97c78ee0f9-246",
+      "id": "esma-casp-539e97c78ee0f9-251",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -395565,7 +395591,7 @@
       ]
     },
     {
-      "id": "esma-casp-64ea19882f209b-293",
+      "id": "esma-casp-64ea19882f209b-298",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -395591,7 +395617,7 @@
       ]
     },
     {
-      "id": "esma-casp-6b4c24cbf32681-199",
+      "id": "esma-casp-6b4c24cbf32681-203",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -395617,7 +395643,7 @@
       ]
     },
     {
-      "id": "esma-casp-37b0684019e0ea-197",
+      "id": "esma-casp-37b0684019e0ea-201",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -395643,7 +395669,7 @@
       ]
     },
     {
-      "id": "esma-casp-db48f2aba358f7-191",
+      "id": "esma-casp-db48f2aba358f7-195",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -395671,7 +395697,7 @@
       ]
     },
     {
-      "id": "esma-casp-954b7eb28603f3-406",
+      "id": "esma-casp-954b7eb28603f3-412",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -395730,7 +395756,33 @@
       ]
     },
     {
-      "id": "esma-casp-3616a1b368570a-252",
+      "id": "esma-casp-490c1f44327d34-190",
+      "source_id": "esma-casp",
+      "region": "EU",
+      "type": "register",
+      "status": "authorized",
+      "name": "meine Volksbank Raiffeisenbank eG",
+      "aliases": [],
+      "domains": [
+        "vb-rb.de"
+      ],
+      "authority": "Federal Financial Supervisory Authority (BaFin)",
+      "country": "DE",
+      "date": "",
+      "title": "ESMA MiCA – autorisierter CASP",
+      "summary_de": "Eintrag im offiziellen ESMA-MiCA-Register autorisierter Crypto-Asset Service Provider.",
+      "summary_en": "Entry in the official ESMA MiCA register of authorised crypto-asset service providers.",
+      "source_url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica",
+      "source_dataset": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv",
+      "withdrawal_date": "",
+      "match_terms": [
+        "meine Volksbank Raiffeisenbank eG",
+        "meine Volksbank Raiffeisenbank eG",
+        "vb-rb.de"
+      ]
+    },
+    {
+      "id": "esma-casp-3616a1b368570a-257",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -395758,7 +395810,7 @@
       ]
     },
     {
-      "id": "esma-casp-058857d3cff6b4-247",
+      "id": "esma-casp-058857d3cff6b4-252",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -395786,7 +395838,7 @@
       ]
     },
     {
-      "id": "esma-casp-a1331c88d8c9a3-226",
+      "id": "esma-casp-a1331c88d8c9a3-231",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -395814,7 +395866,7 @@
       ]
     },
     {
-      "id": "esma-casp-22eb1960fb43c3-210",
+      "id": "esma-casp-22eb1960fb43c3-214",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -395893,7 +395945,7 @@
       ]
     },
     {
-      "id": "esma-casp-a0d24bf7bd0491-381",
+      "id": "esma-casp-a0d24bf7bd0491-386",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -395921,7 +395973,7 @@
       ]
     },
     {
-      "id": "esma-casp-fe5c96e82923c7-360",
+      "id": "esma-casp-fe5c96e82923c7-365",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -395974,7 +396026,7 @@
       ]
     },
     {
-      "id": "esma-casp-20e8b2771a0bc9-281",
+      "id": "esma-casp-20e8b2771a0bc9-286",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -396078,7 +396130,7 @@
       ]
     },
     {
-      "id": "esma-casp-3a0d7b2b41340c-327",
+      "id": "esma-casp-3a0d7b2b41340c-332",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -396106,7 +396158,7 @@
       ]
     },
     {
-      "id": "esma-casp-edefd578a91673-308",
+      "id": "esma-casp-edefd578a91673-313",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -396134,7 +396186,7 @@
       ]
     },
     {
-      "id": "esma-casp-f3114312f23421-325",
+      "id": "esma-casp-f3114312f23421-330",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -396162,7 +396214,7 @@
       ]
     },
     {
-      "id": "esma-casp-15125c7574b688-335",
+      "id": "esma-casp-15125c7574b688-340",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -396190,7 +396242,7 @@
       ]
     },
     {
-      "id": "esma-casp-dc2bd118b5b0a7-333",
+      "id": "esma-casp-dc2bd118b5b0a7-338",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -396268,7 +396320,7 @@
       ]
     },
     {
-      "id": "esma-casp-7dfed845dd9501-220",
+      "id": "esma-casp-7dfed845dd9501-225",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -396296,7 +396348,7 @@
       ]
     },
     {
-      "id": "esma-casp-72a3fb4cb4b45e-193",
+      "id": "esma-casp-72a3fb4cb4b45e-197",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -396324,7 +396376,7 @@
       ]
     },
     {
-      "id": "esma-casp-8760124120058c-394",
+      "id": "esma-casp-8760124120058c-400",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -396352,7 +396404,7 @@
       ]
     },
     {
-      "id": "esma-casp-91fb8b92ba2602-306",
+      "id": "esma-casp-91fb8b92ba2602-311",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -396380,7 +396432,7 @@
       ]
     },
     {
-      "id": "esma-casp-1281c48ef2081d-408",
+      "id": "esma-casp-1281c48ef2081d-414",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -396408,7 +396460,7 @@
       ]
     },
     {
-      "id": "esma-casp-f446acf9548059-336",
+      "id": "esma-casp-f446acf9548059-341",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -396436,7 +396488,7 @@
       ]
     },
     {
-      "id": "esma-casp-5a871a1dc9cd73-283",
+      "id": "esma-casp-5a871a1dc9cd73-288",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -396464,7 +396516,7 @@
       ]
     },
     {
-      "id": "esma-casp-324d13e649d7b5-349",
+      "id": "esma-casp-324d13e649d7b5-354",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -396492,7 +396544,7 @@
       ]
     },
     {
-      "id": "esma-casp-f10ae29044d825-366",
+      "id": "esma-casp-f10ae29044d825-371",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -396518,7 +396570,7 @@
       ]
     },
     {
-      "id": "esma-casp-ae0b3f322640ff-351",
+      "id": "esma-casp-ae0b3f322640ff-356",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -396546,7 +396598,7 @@
       ]
     },
     {
-      "id": "esma-casp-2a5116a34442e4-201",
+      "id": "esma-casp-2a5116a34442e4-205",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -396600,7 +396652,7 @@
       ]
     },
     {
-      "id": "esma-casp-d464c0b06091c6-399",
+      "id": "esma-casp-d464c0b06091c6-405",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -396681,7 +396733,7 @@
       ]
     },
     {
-      "id": "esma-casp-d83ae3a5931650-345",
+      "id": "esma-casp-d83ae3a5931650-350",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -396709,7 +396761,7 @@
       ]
     },
     {
-      "id": "esma-casp-e25bbae85b9442-245",
+      "id": "esma-casp-e25bbae85b9442-250",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -396737,7 +396789,7 @@
       ]
     },
     {
-      "id": "esma-casp-a62512e08a27ca-303",
+      "id": "esma-casp-a62512e08a27ca-308",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -396765,7 +396817,7 @@
       ]
     },
     {
-      "id": "esma-casp-d5b1d03a0ff2c4-274",
+      "id": "esma-casp-d5b1d03a0ff2c4-279",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -396795,7 +396847,7 @@
       ]
     },
     {
-      "id": "esma-casp-29b684100b20c6-240",
+      "id": "esma-casp-29b684100b20c6-245",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -396823,7 +396875,7 @@
       ]
     },
     {
-      "id": "esma-casp-6419ca45d97752-270",
+      "id": "esma-casp-6419ca45d97752-275",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -396851,7 +396903,7 @@
       ]
     },
     {
-      "id": "esma-casp-0b65d547bb1f66-269",
+      "id": "esma-casp-0b65d547bb1f66-274",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -396904,7 +396956,7 @@
       ]
     },
     {
-      "id": "esma-casp-8fe5660dbc6a30-190",
+      "id": "esma-casp-8fe5660dbc6a30-194",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -396932,7 +396984,7 @@
       ]
     },
     {
-      "id": "esma-casp-952893c524d21f-277",
+      "id": "esma-casp-952893c524d21f-282",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -396960,7 +397012,7 @@
       ]
     },
     {
-      "id": "esma-casp-3fe8bec4164df5-261",
+      "id": "esma-casp-3fe8bec4164df5-266",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -397064,7 +397116,7 @@
       ]
     },
     {
-      "id": "esma-casp-b4a261e961c7d8-215",
+      "id": "esma-casp-b4a261e961c7d8-219",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -397092,7 +397144,7 @@
       ]
     },
     {
-      "id": "esma-casp-aa4c88336bbe7b-211",
+      "id": "esma-casp-aa4c88336bbe7b-215",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -397120,7 +397172,7 @@
       ]
     },
     {
-      "id": "esma-casp-adf06724f2cc6a-272",
+      "id": "esma-casp-adf06724f2cc6a-277",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -397148,7 +397200,7 @@
       ]
     },
     {
-      "id": "esma-casp-ebedfab7d96077-239",
+      "id": "esma-casp-ebedfab7d96077-244",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -397592,7 +397644,7 @@
       ]
     },
     {
-      "id": "esma-casp-50254e78bc726d-273",
+      "id": "esma-casp-50254e78bc726d-278",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -397620,7 +397672,7 @@
       ]
     },
     {
-      "id": "esma-casp-8a43912f9fb44e-244",
+      "id": "esma-casp-8a43912f9fb44e-249",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -397646,7 +397698,7 @@
       ]
     },
     {
-      "id": "esma-casp-23f7f629b329eb-257",
+      "id": "esma-casp-23f7f629b329eb-262",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -397674,7 +397726,7 @@
       ]
     },
     {
-      "id": "esma-casp-3c6a9056c708a0-229",
+      "id": "esma-casp-3c6a9056c708a0-234",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -397702,7 +397754,7 @@
       ]
     },
     {
-      "id": "esma-casp-47f6a089d4a151-204",
+      "id": "esma-casp-47f6a089d4a151-208",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -397758,7 +397810,7 @@
       ]
     },
     {
-      "id": "esma-casp-d880b084bca669-323",
+      "id": "esma-casp-d880b084bca669-328",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -397784,7 +397836,7 @@
       ]
     },
     {
-      "id": "esma-casp-978eaa94c20200-284",
+      "id": "esma-casp-978eaa94c20200-289",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -397812,7 +397864,7 @@
       ]
     },
     {
-      "id": "esma-casp-d7e428093d4516-304",
+      "id": "esma-casp-d7e428093d4516-309",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -397865,7 +397917,7 @@
       ]
     },
     {
-      "id": "esma-casp-82a167a3e5a1e5-241",
+      "id": "esma-casp-82a167a3e5a1e5-246",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -397893,7 +397945,7 @@
       ]
     },
     {
-      "id": "esma-casp-233ab9b57bb379-297",
+      "id": "esma-casp-233ab9b57bb379-302",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -397949,7 +398001,7 @@
       ]
     },
     {
-      "id": "esma-casp-b4bac49362d9d9-402",
+      "id": "esma-casp-b4bac49362d9d9-408",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -397975,7 +398027,7 @@
       ]
     },
     {
-      "id": "esma-casp-4da3f23921559a-196",
+      "id": "esma-casp-4da3f23921559a-200",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -398057,7 +398109,7 @@
       ]
     },
     {
-      "id": "esma-casp-663633d4cb4fef-256",
+      "id": "esma-casp-663633d4cb4fef-261",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -398085,7 +398137,7 @@
       ]
     },
     {
-      "id": "esma-casp-98ee6b433668c5-326",
+      "id": "esma-casp-98ee6b433668c5-331",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -398113,7 +398165,7 @@
       ]
     },
     {
-      "id": "esma-casp-f035baa0a79327-330",
+      "id": "esma-casp-f035baa0a79327-335",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -398192,7 +398244,7 @@
       ]
     },
     {
-      "id": "esma-casp-24712866481341-301",
+      "id": "esma-casp-24712866481341-306",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -398246,7 +398298,7 @@
       ]
     },
     {
-      "id": "esma-casp-c2c139b05f05b1-230",
+      "id": "esma-casp-c2c139b05f05b1-235",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -398272,7 +398324,7 @@
       ]
     },
     {
-      "id": "esma-casp-669043a4361c52-342",
+      "id": "esma-casp-669043a4361c52-347",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -398352,7 +398404,7 @@
       ]
     },
     {
-      "id": "esma-casp-f65469d1feff4a-359",
+      "id": "esma-casp-f65469d1feff4a-364",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -398378,7 +398430,7 @@
       ]
     },
     {
-      "id": "esma-casp-b4767cad0df634-350",
+      "id": "esma-casp-b4767cad0df634-355",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -398404,7 +398456,7 @@
       ]
     },
     {
-      "id": "esma-casp-d93f203f87064e-319",
+      "id": "esma-casp-d93f203f87064e-324",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -398432,7 +398484,7 @@
       ]
     },
     {
-      "id": "esma-casp-6460d7b577cf8b-318",
+      "id": "esma-casp-6460d7b577cf8b-323",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -398460,7 +398512,7 @@
       ]
     },
     {
-      "id": "esma-casp-9950c57185e938-278",
+      "id": "esma-casp-9950c57185e938-283",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -398542,7 +398594,7 @@
       ]
     },
     {
-      "id": "esma-casp-e2977694fc6941-316",
+      "id": "esma-casp-e2977694fc6941-321",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -398570,7 +398622,7 @@
       ]
     },
     {
-      "id": "esma-casp-9bf2ca62b5ba19-300",
+      "id": "esma-casp-9bf2ca62b5ba19-305",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -398598,7 +398650,7 @@
       ]
     },
     {
-      "id": "esma-casp-aed788da3cfd71-347",
+      "id": "esma-casp-aed788da3cfd71-352",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -398652,7 +398704,7 @@
       ]
     },
     {
-      "id": "esma-casp-097cf82a7b8efb-409",
+      "id": "esma-casp-097cf82a7b8efb-415",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -398706,7 +398758,7 @@
       ]
     },
     {
-      "id": "esma-casp-064f20aca4070a-218",
+      "id": "esma-casp-064f20aca4070a-223",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -398734,7 +398786,7 @@
       ]
     },
     {
-      "id": "esma-casp-e4890a2b17bd31-268",
+      "id": "esma-casp-e4890a2b17bd31-273",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -399008,7 +399060,7 @@
       ]
     },
     {
-      "id": "esma-casp-699a4674d658c5-390",
+      "id": "esma-casp-699a4674d658c5-396",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -399033,7 +399085,7 @@
       ]
     },
     {
-      "id": "esma-casp-4ac12a009fa7c1-305",
+      "id": "esma-casp-4ac12a009fa7c1-310",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -399061,7 +399113,7 @@
       ]
     },
     {
-      "id": "esma-casp-13cbfccb465972-309",
+      "id": "esma-casp-13cbfccb465972-314",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -399089,7 +399141,7 @@
       ]
     },
     {
-      "id": "esma-casp-421fb0e2add6da-310",
+      "id": "esma-casp-421fb0e2add6da-315",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -399117,7 +399169,7 @@
       ]
     },
     {
-      "id": "esma-casp-8f56216de4d8c2-307",
+      "id": "esma-casp-8f56216de4d8c2-312",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -399173,13 +399225,15 @@
       ]
     },
     {
-      "id": "esma-casp-94bb221cfa1ddd-396",
+      "id": "esma-casp-94bb221cfa1ddd-402",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
       "status": "authorized",
       "name": "Uphold Digital Assets Europe, Unipessoal Lda",
-      "aliases": [],
+      "aliases": [
+        "UDAE Uphold Uphold Portugal Uphold Europe"
+      ],
       "domains": [
         "uphold.com"
       ],
@@ -399194,6 +399248,7 @@
       "withdrawal_date": "",
       "match_terms": [
         "Uphold Digital Assets Europe, Unipessoal Lda",
+        "UDAE Uphold Uphold Portugal Uphold Europe",
         "uphold.com"
       ]
     },
@@ -399278,6 +399333,34 @@
       ]
     },
     {
+      "id": "esma-casp-61afc7dec9da5d-221",
+      "source_id": "esma-casp",
+      "region": "EU",
+      "type": "register",
+      "status": "authorized",
+      "name": "VENGA EUROPE, S.L.",
+      "aliases": [
+        "VENGA"
+      ],
+      "domains": [
+        "venga.com"
+      ],
+      "authority": "Comision Nacional del Mercado de Valores (CNMV)",
+      "country": "ES",
+      "date": "",
+      "title": "ESMA MiCA – autorisierter CASP",
+      "summary_de": "Eintrag im offiziellen ESMA-MiCA-Register autorisierter Crypto-Asset Service Provider.",
+      "summary_en": "Entry in the official ESMA MiCA register of authorised crypto-asset service providers.",
+      "source_url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica",
+      "source_dataset": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv",
+      "withdrawal_date": "",
+      "match_terms": [
+        "VENGA EUROPE, S.L.",
+        "VENGA",
+        "venga.com"
+      ]
+    },
+    {
       "id": "esma-casp-e87546aa2b8a1d-152",
       "source_id": "esma-casp",
       "region": "EU",
@@ -399356,7 +399439,7 @@
       ]
     },
     {
-      "id": "esma-casp-5f060db17f60ac-280",
+      "id": "esma-casp-5f060db17f60ac-285",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -399382,7 +399465,7 @@
       ]
     },
     {
-      "id": "esma-casp-5286f8b6f93ace-365",
+      "id": "esma-casp-5286f8b6f93ace-370",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -399928,6 +400011,32 @@
       ]
     },
     {
+      "id": "esma-casp-aff8c38bfbc5ce-192",
+      "source_id": "esma-casp",
+      "region": "EU",
+      "type": "register",
+      "status": "authorized",
+      "name": "Volksbank Plochingen eG",
+      "aliases": [],
+      "domains": [
+        "volksbank-plochingen.de"
+      ],
+      "authority": "Federal Financial Supervisory Authority (BaFin)",
+      "country": "DE",
+      "date": "",
+      "title": "ESMA MiCA – autorisierter CASP",
+      "summary_de": "Eintrag im offiziellen ESMA-MiCA-Register autorisierter Crypto-Asset Service Provider.",
+      "summary_en": "Entry in the official ESMA MiCA register of authorised crypto-asset service providers.",
+      "source_url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica",
+      "source_dataset": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv",
+      "withdrawal_date": "",
+      "match_terms": [
+        "Volksbank Plochingen eG",
+        "Volksbank Plochingen eG",
+        "volksbank-plochingen.de"
+      ]
+    },
+    {
       "id": "esma-casp-d01bd17460255b-81",
       "source_id": "esma-casp",
       "region": "EU",
@@ -400107,6 +400216,32 @@
         "Volksbank Schwarzwald-Donau-Neckar eG",
         "Volksbank Schwarzwald-Donau-Neckar eG",
         "vbsdn.de"
+      ]
+    },
+    {
+      "id": "esma-casp-7e34a72e5165a5-191",
+      "source_id": "esma-casp",
+      "region": "EU",
+      "type": "register",
+      "status": "authorized",
+      "name": "Volksbank Vechta eG",
+      "aliases": [],
+      "domains": [
+        "vbvechta.de"
+      ],
+      "authority": "Federal Financial Supervisory Authority (BaFin)",
+      "country": "DE",
+      "date": "",
+      "title": "ESMA MiCA – autorisierter CASP",
+      "summary_de": "Eintrag im offiziellen ESMA-MiCA-Register autorisierter Crypto-Asset Service Provider.",
+      "summary_en": "Entry in the official ESMA MiCA register of authorised crypto-asset service providers.",
+      "source_url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica",
+      "source_dataset": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv",
+      "withdrawal_date": "",
+      "match_terms": [
+        "Volksbank Vechta eG",
+        "Volksbank Vechta eG",
+        "vbvechta.de"
       ]
     },
     {
@@ -400552,6 +400687,32 @@
       ]
     },
     {
+      "id": "esma-casp-cbbb82cccaeff5-193",
+      "source_id": "esma-casp",
+      "region": "EU",
+      "type": "register",
+      "status": "authorized",
+      "name": "VR-Bank Ismaning Hallbergmoos Neufahrn eG",
+      "aliases": [],
+      "domains": [
+        "vrbank-ihn.de"
+      ],
+      "authority": "Federal Financial Supervisory Authority (BaFin)",
+      "country": "DE",
+      "date": "",
+      "title": "ESMA MiCA – autorisierter CASP",
+      "summary_de": "Eintrag im offiziellen ESMA-MiCA-Register autorisierter Crypto-Asset Service Provider.",
+      "summary_en": "Entry in the official ESMA MiCA register of authorised crypto-asset service providers.",
+      "source_url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica",
+      "source_dataset": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv",
+      "withdrawal_date": "",
+      "match_terms": [
+        "VR-Bank Ismaning Hallbergmoos Neufahrn eG",
+        "VR-Bank Ismaning Hallbergmoos Neufahrn eG",
+        "vrbank-ihn.de"
+      ]
+    },
+    {
       "id": "esma-casp-ae39b4368a1fd2-126",
       "source_id": "esma-casp",
       "region": "EU",
@@ -400682,7 +400843,7 @@
       ]
     },
     {
-      "id": "esma-casp-d0d6c9b7bee8d0-358",
+      "id": "esma-casp-d0d6c9b7bee8d0-363",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -400788,7 +400949,7 @@
       ]
     },
     {
-      "id": "esma-casp-5a59187ebb8c76-382",
+      "id": "esma-casp-5a59187ebb8c76-387",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -400820,7 +400981,7 @@
       ]
     },
     {
-      "id": "esma-casp-7dad280e0f8589-387",
+      "id": "esma-casp-7dad280e0f8589-392",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -400877,7 +401038,7 @@
       ]
     },
     {
-      "id": "esma-casp-fc74501df18f45-263",
+      "id": "esma-casp-fc74501df18f45-268",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -400931,7 +401092,7 @@
       ]
     },
     {
-      "id": "esma-casp-4da5bae3f74049-254",
+      "id": "esma-casp-4da5bae3f74049-259",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -400985,7 +401146,7 @@
       ]
     },
     {
-      "id": "esma-casp-d0d85e3beae925-295",
+      "id": "esma-casp-d0d85e3beae925-300",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -401011,7 +401172,7 @@
       ]
     },
     {
-      "id": "esma-casp-85a74af0956b5f-259",
+      "id": "esma-casp-85a74af0956b5f-264",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -401064,7 +401225,7 @@
       ]
     },
     {
-      "id": "esma-casp-3e7e05d16fca00-291",
+      "id": "esma-casp-3e7e05d16fca00-296",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -401092,7 +401253,7 @@
       ]
     },
     {
-      "id": "esma-casp-9d9e9d1652c642-288",
+      "id": "esma-casp-9d9e9d1652c642-293",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -401120,7 +401281,7 @@
       ]
     },
     {
-      "id": "esma-casp-1bc7f56a95dcf5-352",
+      "id": "esma-casp-1bc7f56a95dcf5-357",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -401148,7 +401309,7 @@
       ]
     },
     {
-      "id": "esma-casp-88db787812566d-362",
+      "id": "esma-casp-88db787812566d-367",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -401174,7 +401335,7 @@
       ]
     },
     {
-      "id": "esma-casp-8bea6c2e7949de-376",
+      "id": "esma-casp-8bea6c2e7949de-381",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -401202,7 +401363,7 @@
       ]
     },
     {
-      "id": "esma-casp-acde1775115fad-292",
+      "id": "esma-casp-acde1775115fad-297",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -401228,7 +401389,7 @@
       ]
     },
     {
-      "id": "esma-casp-5a5dbbccb810bf-339",
+      "id": "esma-casp-5a5dbbccb810bf-344",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -401256,7 +401417,7 @@
       ]
     },
     {
-      "id": "esma-casp-633d11d4daccec-314",
+      "id": "esma-casp-633d11d4daccec-319",
       "source_id": "esma-casp",
       "region": "EU",
       "type": "register",
@@ -401842,7 +402003,7 @@
       ]
     },
     {
-      "id": "esma-non-compliant-4dc71e86bc229d-210",
+      "id": "esma-non-compliant-4dc71e86bc229d-211",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
@@ -401974,7 +402135,7 @@
       ]
     },
     {
-      "id": "esma-non-compliant-299b8266f8260e-195",
+      "id": "esma-non-compliant-299b8266f8260e-196",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
@@ -402002,7 +402163,7 @@
       ]
     },
     {
-      "id": "esma-non-compliant-ef31ef4ac2203f-211",
+      "id": "esma-non-compliant-ef31ef4ac2203f-212",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
@@ -402056,7 +402217,7 @@
       ]
     },
     {
-      "id": "esma-non-compliant-2b0603c2b2b79c-190",
+      "id": "esma-non-compliant-2b0603c2b2b79c-191",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
@@ -402436,7 +402597,7 @@
       ]
     },
     {
-      "id": "esma-non-compliant-9d6de9b56427e6-194",
+      "id": "esma-non-compliant-9d6de9b56427e6-195",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
@@ -402576,7 +402737,7 @@
       ]
     },
     {
-      "id": "esma-non-compliant-473f1ae9714321-206",
+      "id": "esma-non-compliant-473f1ae9714321-207",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
@@ -403296,7 +403457,7 @@
       ]
     },
     {
-      "id": "esma-non-compliant-1aef848eab3b37-209",
+      "id": "esma-non-compliant-1aef848eab3b37-210",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
@@ -403324,7 +403485,7 @@
       ]
     },
     {
-      "id": "esma-non-compliant-d8982f283cc14d-213",
+      "id": "esma-non-compliant-d8982f283cc14d-214",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
@@ -403648,7 +403809,7 @@
       ]
     },
     {
-      "id": "esma-non-compliant-8ad5509ec3b7ef-192",
+      "id": "esma-non-compliant-8ad5509ec3b7ef-193",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
@@ -403758,7 +403919,7 @@
       ]
     },
     {
-      "id": "esma-non-compliant-e215f9ac65942d-203",
+      "id": "esma-non-compliant-e215f9ac65942d-204",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
@@ -403968,7 +404129,7 @@
       ]
     },
     {
-      "id": "esma-non-compliant-1fcbb8b7ec4455-208",
+      "id": "esma-non-compliant-1fcbb8b7ec4455-209",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
@@ -404152,7 +404313,7 @@
       ]
     },
     {
-      "id": "esma-non-compliant-fec6a146a799ba-205",
+      "id": "esma-non-compliant-fec6a146a799ba-206",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
@@ -404480,7 +404641,7 @@
       ]
     },
     {
-      "id": "esma-non-compliant-6bc0407bbe4527-200",
+      "id": "esma-non-compliant-6bc0407bbe4527-201",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
@@ -404594,7 +404755,7 @@
       ]
     },
     {
-      "id": "esma-non-compliant-b71e3b62f3971e-217",
+      "id": "esma-non-compliant-b71e3b62f3971e-218",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
@@ -404646,7 +404807,47 @@
       ]
     },
     {
-      "id": "esma-non-compliant-29360d6e6cfe01-216",
+      "id": "esma-non-compliant-c4b20be41e2772-189",
+      "source_id": "esma-non-compliant",
+      "region": "EU",
+      "type": "warning",
+      "status": "non_compliant",
+      "name": "Maturesorio",
+      "aliases": [],
+      "domains": [
+        "maturesorio.com",
+        "maturesorio-ai.com",
+        "maturesorio-it.net",
+        "maturesorio.it",
+        "maturesorio-ia.com",
+        "maturesorio.org",
+        "maturesorio.net",
+        "finzy0-id97.sbs"
+      ],
+      "authority": "Commissione Nazionale per le Societa e la Borsa (CONSOB)",
+      "country": "IT",
+      "date": "19/11/2026",
+      "title": "ESMA MiCA – Non-Compliant Entity",
+      "summary_de": "Eintrag im offiziellen ESMA-MiCA-Register nicht konformer Anbieter von Kryptowerte-Dienstleistungen. Behördlicher Grund: None",
+      "summary_en": "Entry in the official ESMA MiCA register of non-compliant entities providing crypto-asset services. Regulatory reason: None",
+      "source_url": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica",
+      "source_dataset": "https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv",
+      "reason": "None",
+      "match_terms": [
+        "Maturesorio",
+        "Maturesorio",
+        "maturesorio.com",
+        "maturesorio-ai.com",
+        "maturesorio-it.net",
+        "maturesorio.it",
+        "maturesorio-ia.com",
+        "maturesorio.org",
+        "maturesorio.net",
+        "finzy0-id97.sbs"
+      ]
+    },
+    {
+      "id": "esma-non-compliant-29360d6e6cfe01-217",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
@@ -404700,7 +404901,7 @@
       ]
     },
     {
-      "id": "esma-non-compliant-d8f14ef6278873-197",
+      "id": "esma-non-compliant-d8f14ef6278873-198",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
@@ -404846,7 +405047,7 @@
       ]
     },
     {
-      "id": "esma-non-compliant-30bf97ffe4f57d-202",
+      "id": "esma-non-compliant-30bf97ffe4f57d-203",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
@@ -404994,7 +405195,7 @@
       ]
     },
     {
-      "id": "esma-non-compliant-332f4a50910859-212",
+      "id": "esma-non-compliant-332f4a50910859-213",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
@@ -406063,7 +406264,7 @@
       ]
     },
     {
-      "id": "esma-non-compliant-661bdc0fdeefb7-189",
+      "id": "esma-non-compliant-661bdc0fdeefb7-190",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
@@ -406221,7 +406422,7 @@
       ]
     },
     {
-      "id": "esma-non-compliant-d1974969173187-199",
+      "id": "esma-non-compliant-d1974969173187-200",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
@@ -406249,7 +406450,7 @@
       ]
     },
     {
-      "id": "esma-non-compliant-532861031c94a0-193",
+      "id": "esma-non-compliant-532861031c94a0-194",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
@@ -406277,7 +406478,7 @@
       ]
     },
     {
-      "id": "esma-non-compliant-5b28f2c3ca5172-198",
+      "id": "esma-non-compliant-5b28f2c3ca5172-199",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
@@ -406305,7 +406506,7 @@
       ]
     },
     {
-      "id": "esma-non-compliant-1995e850ab8c8d-204",
+      "id": "esma-non-compliant-1995e850ab8c8d-205",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
@@ -406333,7 +406534,7 @@
       ]
     },
     {
-      "id": "esma-non-compliant-9c76762c5bcfc5-201",
+      "id": "esma-non-compliant-9c76762c5bcfc5-202",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
@@ -406361,7 +406562,7 @@
       ]
     },
     {
-      "id": "esma-non-compliant-d0ba86e4391aac-215",
+      "id": "esma-non-compliant-d0ba86e4391aac-216",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
@@ -406389,7 +406590,7 @@
       ]
     },
     {
-      "id": "esma-non-compliant-505b9df8d0a6b1-191",
+      "id": "esma-non-compliant-505b9df8d0a6b1-192",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
@@ -406417,7 +406618,7 @@
       ]
     },
     {
-      "id": "esma-non-compliant-8e682cdafcf12d-196",
+      "id": "esma-non-compliant-8e682cdafcf12d-197",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
@@ -406584,7 +406785,7 @@
       ]
     },
     {
-      "id": "esma-non-compliant-e6aefba785bc81-207",
+      "id": "esma-non-compliant-e6aefba785bc81-208",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
@@ -406663,7 +406864,7 @@
       ]
     },
     {
-      "id": "esma-non-compliant-03ac28ba831a24-214",
+      "id": "esma-non-compliant-03ac28ba831a24-215",
       "source_id": "esma-non-compliant",
       "region": "EU",
       "type": "warning",
