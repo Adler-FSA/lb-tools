@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-28T14:33:44Z",
+  "generated_at": "2026-11-28T15:26:49Z",
   "source_status": {
     "esma-casp": {
       "status": "available",
@@ -49,10 +49,10 @@
     },
     "eba-credit-institutions": {
       "status": "available",
-      "last_success": "2026-11-27T16:34:58Z",
-      "records": 3614,
+      "last_success": "2026-11-28T15:26:49Z",
+      "records": 3612,
       "dataset": "https://euclid.eba.europa.eu/register/api/search/entities",
-      "response_sha256": "711a9d21f398875fac5dc80fc884baa4e71d83f65c938f4a74d59802594aff2a"
+      "response_sha256": "ae0197d49242a27413288e1588dcc11702fb8a85c150401374072a359c0afa2f"
     }
   },
   "records": [
@@ -17853,40 +17853,6 @@
       ]
     },
     {
-      "id": "eba-credit-institutions-c5d6b1c4dad0f88efe",
-      "source_id": "eba-credit-institutions",
-      "region": "EU",
-      "type": "register",
-      "status": "authorized",
-      "name": "ABN AMRO Hypotheken Groep B.V.",
-      "aliases": [],
-      "domains": [],
-      "authority": "European Banking Authority / zuständige nationale Aufsicht",
-      "competent_authority_code": "NL_DNB",
-      "country": "NL",
-      "date": "2019-04-29",
-      "last_status_date": "2019-04-29",
-      "authorization_history": [
-        "2019-04-29"
-      ],
-      "title": "EBA – Kreditinstitut",
-      "summary_de": "Offizieller Eintrag im EBA-Kreditinstitutsregister als Kreditinstitut. Die im EBA-Datensatz geführte Zulassungshistorie weist den Eintrag derzeit als aktiv aus. Das EBA-Register bündelt Angaben der zuständigen nationalen Aufsichtsbehörden; rechtlich maßgeblich bleiben die jeweiligen nationalen Register und Zuständigkeiten. Ein Registertreffer ist kein Gütesiegel für ein konkretes Angebot.",
-      "summary_en": "Official entry in the EBA credit institutions register as a credit institution. The authorisation history in the EBA dataset currently indicates an active entry. The EBA register consolidates information supplied by national competent authorities; the relevant national registers and competences remain legally authoritative. A register match is not a seal of approval for a specific offer.",
-      "source_url": "https://euclid.eba.europa.eu/register/cir/search",
-      "source_dataset": "https://euclid.eba.europa.eu/register/api/search/entities",
-      "entity_type": "CRD_CRE_INS",
-      "entity_code": "724500CH8CC5T0YOLT90",
-      "lei": "724500CH8CC5T0YOLT90",
-      "national_reference": "08024285",
-      "city": "AMERSFOORT",
-      "last_update": "20240930000000000",
-      "match_terms": [
-        "ABN AMRO Hypotheken Groep B.V.",
-        "724500CH8CC5T0YOLT90",
-        "08024285"
-      ]
-    },
-    {
       "id": "eba-credit-institutions-3351eec1252f5bb904",
       "source_id": "eba-credit-institutions",
       "region": "EU",
@@ -21747,40 +21713,6 @@
         "BANCA CESARE PONTI S.P.A.",
         "549300DY78U4CMKNHE48",
         "3084"
-      ]
-    },
-    {
-      "id": "eba-credit-institutions-5d2406af219fccf719",
-      "source_id": "eba-credit-institutions",
-      "region": "EU",
-      "type": "register",
-      "status": "authorized",
-      "name": "BANCA CF+ CREDITO FONDIARIO S.P.A.",
-      "aliases": [],
-      "domains": [],
-      "authority": "European Banking Authority / zuständige nationale Aufsicht",
-      "competent_authority_code": "IT_BI",
-      "country": "IT",
-      "date": "2017-03-20",
-      "last_status_date": "2017-03-20",
-      "authorization_history": [
-        "2017-03-20"
-      ],
-      "title": "EBA – Kreditinstitut",
-      "summary_de": "Offizieller Eintrag im EBA-Kreditinstitutsregister als Kreditinstitut. Die im EBA-Datensatz geführte Zulassungshistorie weist den Eintrag derzeit als aktiv aus. Das EBA-Register bündelt Angaben der zuständigen nationalen Aufsichtsbehörden; rechtlich maßgeblich bleiben die jeweiligen nationalen Register und Zuständigkeiten. Ein Registertreffer ist kein Gütesiegel für ein konkretes Angebot.",
-      "summary_en": "Official entry in the EBA credit institutions register as a credit institution. The authorisation history in the EBA dataset currently indicates an active entry. The EBA register consolidates information supplied by national competent authorities; the relevant national registers and competences remain legally authoritative. A register match is not a seal of approval for a specific offer.",
-      "source_url": "https://euclid.eba.europa.eu/register/cir/search",
-      "source_dataset": "https://euclid.eba.europa.eu/register/api/search/entities",
-      "entity_type": "CRD_CRE_INS",
-      "entity_code": "815600C00ED59A620D80",
-      "lei": "815600C00ED59A620D80",
-      "national_reference": "10312",
-      "city": "MILANO",
-      "last_update": "20260331000000000",
-      "match_terms": [
-        "BANCA CF+ CREDITO FONDIARIO S.P.A.",
-        "815600C00ED59A620D80",
-        "10312"
       ]
     },
     {
