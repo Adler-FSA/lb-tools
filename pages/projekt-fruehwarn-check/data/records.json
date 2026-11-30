@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T17:28:14Z",
+  "generated_at": "2026-11-30T19:02:11Z",
   "source_status": {
     "esma-casp": {
       "status": "available",
@@ -49,10 +49,10 @@
     },
     "eba-credit-institutions": {
       "status": "available",
-      "last_success": "2026-11-29T15:28:41Z",
-      "records": 3612,
+      "last_success": "2026-11-30T19:02:11Z",
+      "records": 3611,
       "dataset": "https://euclid.eba.europa.eu/register/api/search/entities",
-      "response_sha256": "ae0197d49242a27413288e1588dcc11702fb8a85c150401374072a359c0afa2f"
+      "response_sha256": "2534bfffda65085542606b7645c792d0fb3f47052666ef69aec89377f84f07a1"
     }
   },
   "records": [
@@ -128716,40 +128716,6 @@
         "Volksbank Alb eG",
         "529900OBUVM58249Q315",
         "101365"
-      ]
-    },
-    {
-      "id": "eba-credit-institutions-9db6036cec2bb88c24",
-      "source_id": "eba-credit-institutions",
-      "region": "EU",
-      "type": "register",
-      "status": "authorized",
-      "name": "Volksbank Allgäu-Oberschwaben eG",
-      "aliases": [],
-      "domains": [],
-      "authority": "European Banking Authority / zuständige nationale Aufsicht",
-      "competent_authority_code": "DE_BAFIN",
-      "country": "DE",
-      "date": "2017-07-18",
-      "last_status_date": "2017-07-18",
-      "authorization_history": [
-        "2017-07-18"
-      ],
-      "title": "EBA – Kreditinstitut",
-      "summary_de": "Offizieller Eintrag im EBA-Kreditinstitutsregister als Kreditinstitut. Die im EBA-Datensatz geführte Zulassungshistorie weist den Eintrag derzeit als aktiv aus. Das EBA-Register bündelt Angaben der zuständigen nationalen Aufsichtsbehörden; rechtlich maßgeblich bleiben die jeweiligen nationalen Register und Zuständigkeiten. Ein Registertreffer ist kein Gütesiegel für ein konkretes Angebot.",
-      "summary_en": "Official entry in the EBA credit institutions register as a credit institution. The authorisation history in the EBA dataset currently indicates an active entry. The EBA register consolidates information supplied by national competent authorities; the relevant national registers and competences remain legally authoritative. A register match is not a seal of approval for a specific offer.",
-      "source_url": "https://euclid.eba.europa.eu/register/cir/search",
-      "source_dataset": "https://euclid.eba.europa.eu/register/api/search/entities",
-      "entity_type": "CRD_CRE_INS",
-      "entity_code": "529900WSDL80S6P1IS39",
-      "lei": "529900WSDL80S6P1IS39",
-      "national_reference": "102099",
-      "city": "Leutkirch im Allgäu",
-      "last_update": "20241231000000000",
-      "match_terms": [
-        "Volksbank Allgäu-Oberschwaben eG",
-        "529900WSDL80S6P1IS39",
-        "102099"
       ]
     },
     {
