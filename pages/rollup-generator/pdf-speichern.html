@@ -33,7 +33,7 @@ button.primary{background:var(--mint)}button:disabled{opacity:.45;cursor:not-all
     <button id="share" type="button" disabled data-i18n="share">PDF teilen</button>
   </div>
   <p class="status" id="status" data-i18n="loading">Die fertige Datei wird aus dem Roll-up-Generator übernommen …</p>
-  <p class="note" data-i18n="note">Die PDF wurde bereits erzeugt. Hier wird sie nur als benannte Datei an die Speicher- bzw. Teilen-Funktion deines Geräts übergeben.</p>
+  <p class="note" data-i18n="note">Die PDF wurde bereits erzeugt. Hier wird sie nur als benannte Datei an die Speicher- bzw. Teilen-Funktion deines Geräts übergeben. Auf iPad/iPhone: PDF speichern und anschließend „In Dateien sichern“ wählen.</p>
   <a class="back" href="./index.html" data-i18n="back">Zurück zum Generator</a>
 </main>
 <script>
@@ -42,30 +42,35 @@ button.primary{background:var(--mint)}button:disabled{opacity:.45;cursor:not-all
 var DB_NAME='lb-rollup-pdf-handoff-v1',STORE='files',pdfFile=null,recordToken='';
 var q=new URLSearchParams(location.search),lang=q.get('lang')==='en'?'en':'de';
 var T={
- de:{eyebrow:'LiquidityBooster · fertige PDF',title:'PDF speichern oder teilen',save:'PDF speichern',share:'PDF teilen',loading:'Die fertige Datei wird aus dem Roll-up-Generator übernommen …',note:'Die PDF wurde bereits erzeugt. Hier wird sie nur als benannte Datei an die Speicher- bzw. Teilen-Funktion deines Geräts übergeben.',back:'Zurück zum Generator',ready:'PDF ist fertig und bereit.',none:'Keine fertige PDF vorhanden.',unsupported:'Dieses Gerät stellt hier keine direkte Speicher- oder Dateifreigabe bereit.',shareUnsupported:'Teilen wird auf diesem Gerät für diese PDF nicht unterstützt.',cancel:'Vorgang abgebrochen.',saved:'PDF wurde an die Speicherfunktion übergeben.',shared:'Dateifreigabe geöffnet.'},
- en:{eyebrow:'LiquidityBooster · finished PDF',title:'Save or share PDF',save:'Save PDF',share:'Share PDF',loading:'The finished file is being loaded from the roll-up generator …',note:'The PDF has already been created. This page only hands the named file to your device save or share function.',back:'Back to generator',ready:'PDF is ready.',none:'No finished PDF available.',unsupported:'This device does not provide direct file saving here.',shareUnsupported:'Sharing this PDF is not supported on this device.',cancel:'Cancelled.',saved:'PDF handed to the device save function.',shared:'Share sheet opened.'}
+ de:{eyebrow:'LiquidityBooster · fertige PDF',title:'PDF speichern oder teilen',save:'PDF speichern',share:'PDF teilen',loading:'Die fertige Datei wird aus dem Roll-up-Generator übernommen …',note:'Die PDF wurde bereits erzeugt. Hier wird sie nur als benannte Datei an die Speicher- bzw. Teilen-Funktion deines Geräts übergeben.',back:'Zurück zum Generator',ready:'PDF ist fertig und bereit.',none:'Keine fertige PDF vorhanden.',unsupported:'Dieser Browser unterstützt die Übergabe einer benannten PDF hier nicht. Öffne den Generator direkt in Safari (iPad/iPhone) oder in einem Desktop-Browser und erstelle die PDF erneut.',shareUnsupported:'Teilen wird auf diesem Gerät für diese PDF nicht unterstützt.',cancel:'Vorgang abgebrochen.',saved:'PDF wurde an die Speicherfunktion übergeben.',shared:'Dateifreigabe geöffnet.',download:'Download mit dem angezeigten Dateinamen gestartet.',failed:'Die benannte PDF konnte nicht übergeben werden. Bitte erneut versuchen oder den Generator direkt im Browser öffnen. Auf iPad/iPhone in der Dateifreigabe „In Dateien sichern“ wählen.'},
+ en:{eyebrow:'LiquidityBooster · finished PDF',title:'Save or share PDF',save:'Save PDF',share:'Share PDF',loading:'The finished file is being loaded from the roll-up generator …',note:'The PDF has already been created. This page only hands the named file to your device save or share function. On iPad/iPhone: select Save PDF, then Save to Files.',back:'Back to generator',ready:'PDF is ready.',none:'No finished PDF available.',unsupported:'This browser cannot hand off a named PDF here. Open the generator directly in Safari (iPad/iPhone) or a desktop browser and create the PDF again.',shareUnsupported:'Sharing this PDF is not supported on this device.',cancel:'Cancelled.',saved:'PDF handed to the device save function.',shared:'Share sheet opened.',download:'Download started with the displayed filename.',failed:'The named PDF could not be handed off. Try again or open the generator directly in the browser. On iPad/iPhone choose Save to Files in the share sheet.'}
  };
 function t(k){return T[lang][k]||k;}
 document.documentElement.lang=lang;
 document.querySelectorAll('[data-i18n]').forEach(function(el){var k=el.getAttribute('data-i18n');if(T[lang][k])el.textContent=T[lang][k];});
 function msg(s,e){var el=document.getElementById('status');el.textContent=s;el.classList.toggle('error',!!e);}
-function canShare(){try{return !!(pdfFile&&navigator.share&&navigator.canShare&&navigator.canShare({files:[pdfFile]}));}catch(e){return false;}}
+function canShare(){try{return !!(pdfFile&&typeof navigator.share==='function'&&(typeof navigator.canShare!=='function'||navigator.canShare({files:[pdfFile]})));}catch(e){return false;}}
+function requiresNativeSave(){return /iPad|iPhone|iPod|Android|Mobile/i.test(navigator.userAgent)||(/Mac/i.test(navigator.platform||navigator.userAgent)&&navigator.maxTouchPoints>1);}
 function openDb(){return new Promise(function(resolve,reject){var req=indexedDB.open(DB_NAME,1);req.onupgradeneeded=function(){if(!req.result.objectStoreNames.contains(STORE))req.result.createObjectStore(STORE,{keyPath:'token'});};req.onsuccess=function(){resolve(req.result);};req.onerror=function(){reject(req.error||new Error('PDF store'));};});}
 async function getRecord(token){var db=await openDb();return new Promise(function(resolve,reject){var tx=db.transaction(STORE,'readonly');var req=tx.objectStore(STORE).get(token);req.onsuccess=function(){resolve(req.result||null);};req.onerror=function(){reject(req.error||new Error('PDF read'));};});}
 async function save(){
  if(!pdfFile)return msg(t('none'),true);
+ // Mobile devices must receive the actual named File, never a Blob-URL download.
+ if(requiresNativeSave()){
+  if(canShare())return share();
+  return msg(t('unsupported'),true);
+ }
  if(typeof window.showSaveFilePicker==='function'){
-  try{var h=await window.showSaveFilePicker({suggestedName:pdfFile.name,types:[{description:'PDF',accept:{'application/pdf':['.pdf']}}]});var w=await h.createWritable();await w.write(pdfFile);await w.close();return msg(t('saved'));}catch(e){if(e&&e.name==='AbortError')return msg(t('cancel'));}
+  try{var h=await window.showSaveFilePicker({suggestedName:pdfFile.name,types:[{description:'PDF',accept:{'application/pdf':['.pdf']}}]});var w=await h.createWritable();await w.write(pdfFile);await w.close();return msg(t('saved'));}catch(e){if(e&&e.name==='AbortError')return msg(t('cancel'));return msg(t('failed'),true);}
  }
- if(canShare()){
-  try{await navigator.share({files:[pdfFile],title:pdfFile.name});return msg(t('saved'));}catch(e){if(e&&e.name==='AbortError')return msg(t('cancel'));}
- }
- var url=URL.createObjectURL(pdfFile),a=document.createElement('a');a.href=url;a.download=pdfFile.name;a.hidden=true;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(url);},1500);msg(t('saved'));
+ if(canShare())return share();
+ var a=document.createElement('a');if(!('download' in a))return msg(t('unsupported'),true);
+ var url=URL.createObjectURL(pdfFile);a.href=url;a.download=pdfFile.name;a.hidden=true;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(url);},30000);msg(t('download'));
 }
 async function share(){
  if(!pdfFile)return msg(t('none'),true);
  if(!canShare())return msg(t('shareUnsupported'),true);
- try{await navigator.share({files:[pdfFile],title:pdfFile.name});msg(t('shared'));}catch(e){if(e&&e.name==='AbortError')return msg(t('cancel'));msg(String(e&&e.message?e.message:e),true);}
+ try{await navigator.share({files:[pdfFile],title:pdfFile.name});msg(t('shared'));}catch(e){if(e&&e.name==='AbortError')return msg(t('cancel'));msg(t('failed'),true);}
 }
 async function load(){
  try{
@@ -74,7 +79,7 @@ async function load(){
   pdfFile=new File([rec.blob],rec.filename,{type:'application/pdf'});
   document.getElementById('filename').textContent=pdfFile.name;
   document.getElementById('meta').textContent=[rec.format||'',rec.created||''].filter(Boolean).join(' · ');
-  document.getElementById('save').disabled=false;document.getElementById('share').disabled=!canShare();msg(t('ready'));
+  document.getElementById('save').disabled=false;document.getElementById('share').disabled=!canShare();msg(t('ready'));if(requiresNativeSave()&&!canShare())msg(t('unsupported'),true);
  }catch(e){msg(e&&e.message?e.message:String(e),true);}
 }
 document.getElementById('save').addEventListener('click',save);
