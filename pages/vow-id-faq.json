@@ -114,11 +114,6 @@
       "id": "partner",
       "de": "Händler & Partner",
       "en": "Merchants & partners"
-    },
-    {
-      "id": "beta",
-      "de": "Beta-Abgleich: offene Bedienung",
-      "en": "Beta review: open UI questions"
     }
   ],
   "review_todo": [
@@ -280,7 +275,8 @@
         "terms",
         "home"
       ],
-      "review_note": "Peter/Oliver: aktuelle Verbindungsschritte und Button-Namen abgleichen."
+      "review_note": "Peter/Oliver: aktuelle Verbindungsschritte und Button-Namen abgleichen.",
+      "review_note_en": "Oliver/Peter: verify the current connection flow and button labels."
     },
     {
       "id": "W02",
@@ -384,7 +380,8 @@
         "terms",
         "home"
       ],
-      "review_note": "Peter/Oliver: Handle beanspruchen, Fehlerfälle und Irreversibilität mit Testkonto prüfen."
+      "review_note": "Peter/Oliver: Handle beanspruchen, Fehlerfälle und Irreversibilität mit Testkonto prüfen.",
+      "review_note_en": "Oliver/Peter: verify handle claiming, error states and whether it can be changed, using a test account."
     },
     {
       "id": "D01",
@@ -511,7 +508,8 @@
         "terms",
         "privacy"
       ],
-      "review_note": "Peter/Oliver: Screenshotfolgen für Datentresor, Weiterleitungs-E-Mail, Einwilligung und Widerruf ergänzen."
+      "review_note": "Peter/Oliver: Screenshotfolgen für Datentresor, Weiterleitungs-E-Mail, Einwilligung und Widerruf ergänzen.",
+      "review_note_en": "Oliver/Peter: add current screenshots for the vault, forwarding email, consent and revocation."
     },
     {
       "id": "E01",
@@ -697,7 +695,8 @@
       "sources": [
         "mr"
       ],
-      "review_note": "Peter/Oliver: Menüpfade für MR → Checkliste, Belege und Prüfstatus ergänzen."
+      "review_note": "Peter/Oliver: Menüpfade für MR → Checkliste, Belege und Prüfstatus ergänzen.",
+      "review_note_en": "Oliver/Peter: document menu routes for MR, checklist, receipts and their status."
     },
     {
       "id": "E10",
@@ -948,7 +947,8 @@
         "mr",
         "terms"
       ],
-      "review_note": "Peter/Oliver: Nur mit separatem Testfall oder unkritischen Screenshots den tatsächlichen MR-Ausüben-Dialog dokumentieren."
+      "review_note": "Peter/Oliver: Nur mit separatem Testfall oder unkritischen Screenshots den tatsächlichen MR-Ausüben-Dialog dokumentieren.",
+      "review_note_en": "Oliver/Peter: document the current MR exercise screens using a safe test case only."
     },
     {
       "id": "P01",
@@ -1070,7 +1070,8 @@
       "sources": [
         "terms"
       ],
-      "review_note": "Peter/Oliver: Zugang zum Stripe-Abrechnungsportal, Kündigungsschritte und Bestätigungsanzeige prüfen."
+      "review_note": "Peter/Oliver: Zugang zum Stripe-Abrechnungsportal, Kündigungsschritte und Bestätigungsanzeige prüfen.",
+      "review_note_en": "Oliver/Peter: verify the Stripe billing portal path, cancellation steps and confirmation."
     },
     {
       "id": "V01",
@@ -1321,7 +1322,8 @@
         "terms",
         "mr"
       ],
-      "review_note": "Peter/Oliver: Affiliate-Bereich, vorhandene Zuordnung und Fehlermeldungen mit aktuellem Testkonto abgleichen."
+      "review_note": "Peter/Oliver: Affiliate-Bereich, vorhandene Zuordnung und Fehlermeldungen mit aktuellem Testkonto abgleichen.",
+      "review_note_en": "Oliver/Peter: verify affiliate attribution, existing assignments and error states in the current beta."
     },
     {
       "id": "U01",
