@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-09T19:28:40Z",
+  "generated_at": "2026-12-09T20:47:03Z",
   "source_status": {
     "esma-casp": {
       "status": "available",
@@ -49,10 +49,10 @@
     },
     "eba-credit-institutions": {
       "status": "available",
-      "last_success": "2026-12-08T18:13:19Z",
-      "records": 3611,
+      "last_success": "2026-12-09T20:47:03Z",
+      "records": 3610,
       "dataset": "https://euclid.eba.europa.eu/register/api/search/entities",
-      "response_sha256": "db1d941a3efa712541b11070b0593d245d0a855654325337d1aad784be378a8a"
+      "response_sha256": "761cad3708bb28e26523d7e06001c6b69bfc8427534dfc6cfb130ae7e4139081"
     }
   },
   "records": [
@@ -20579,7 +20579,7 @@
       "entity_code": "724500A1FNICHSDF2I11",
       "lei": "724500A1FNICHSDF2I11",
       "national_reference": "16062338",
-      "city": "'S-Hertogenbosch",
+      "city": "UTRECHT",
       "last_update": "20260331000000000",
       "match_terms": [
         "ASN Bank N.V.",
@@ -21025,7 +21025,7 @@
       "lei": "724500C60L930FVHS484",
       "national_reference": "39037076",
       "city": "AMSTERDAM-DUIVENDRECHT",
-      "last_update": "20240928000000000",
+      "last_update": "20260209000000000",
       "match_terms": [
         "Ayvens Bank N.V.",
         "724500C60L930FVHS484",
@@ -51641,7 +51641,7 @@
       "entity_code": "724500M1ZIQZJC3F2D30",
       "lei": "724500M1ZIQZJC3F2D30",
       "national_reference": "30067102",
-      "city": "ROTTERDAM",
+      "city": "AMSTERDAM",
       "last_update": "20241231000000000",
       "match_terms": [
         "Brand New Day Bank N.V.",
@@ -63367,7 +63367,7 @@
       "entity_code": "724500EAW1MTCM9M1X68",
       "lei": "724500EAW1MTCM9M1X68",
       "national_reference": "89463366",
-      "city": "Amsterdam",
+      "city": "AMSTERDAM",
       "last_update": "20240901000000000",
       "match_terms": [
         "ClearBank Europe N.V.",
@@ -107303,40 +107303,6 @@
       ]
     },
     {
-      "id": "eba-credit-institutions-853dbb617146e39b8b",
-      "source_id": "eba-credit-institutions",
-      "region": "EU",
-      "type": "register",
-      "status": "authorized",
-      "name": "Rakuten Europe Bank S.A.",
-      "aliases": [],
-      "domains": [],
-      "authority": "European Banking Authority / zuständige nationale Aufsicht",
-      "competent_authority_code": "LU_CSSF",
-      "country": "LU",
-      "date": "2019-04-26",
-      "last_status_date": "2019-04-26",
-      "authorization_history": [
-        "2019-04-26"
-      ],
-      "title": "EBA – Kreditinstitut",
-      "summary_de": "Offizieller Eintrag im EBA-Kreditinstitutsregister als Kreditinstitut. Die im EBA-Datensatz geführte Zulassungshistorie weist den Eintrag derzeit als aktiv aus. Das EBA-Register bündelt Angaben der zuständigen nationalen Aufsichtsbehörden; rechtlich maßgeblich bleiben die jeweiligen nationalen Register und Zuständigkeiten. Ein Registertreffer ist kein Gütesiegel für ein konkretes Angebot.",
-      "summary_en": "Official entry in the EBA credit institutions register as a credit institution. The authorisation history in the EBA dataset currently indicates an active entry. The EBA register consolidates information supplied by national competent authorities; the relevant national registers and competences remain legally authoritative. A register match is not a seal of approval for a specific offer.",
-      "source_url": "https://euclid.eba.europa.eu/register/cir/search",
-      "source_dataset": "https://euclid.eba.europa.eu/register/api/search/entities",
-      "entity_type": "CRD_CRE_INS",
-      "entity_code": "222100F32NUKGGEIT751",
-      "lei": "222100F32NUKGGEIT751",
-      "national_reference": "LUB00394",
-      "city": "LUXEMBOURG",
-      "last_update": "20251231000000000",
-      "match_terms": [
-        "Rakuten Europe Bank S.A.",
-        "222100F32NUKGGEIT751",
-        "LUB00394"
-      ]
-    },
-    {
       "id": "eba-credit-institutions-b89d65742aeaa2c1e7",
       "source_id": "eba-credit-institutions",
       "region": "EU",
@@ -107956,7 +107922,7 @@
       "lei": "89450085BKPB2A2XZE44",
       "national_reference": "LUB00436",
       "city": "Luxembourg",
-      "last_update": "20260701000000000",
+      "last_update": "20260720000000000",
       "match_terms": [
         "Riverty Bank S.A.",
         "89450085BKPB2A2XZE44",
@@ -140962,7 +140928,7 @@
       "entity_code": "5493009SXBGGW7I37Y31",
       "lei": "5493009SXBGGW7I37Y31",
       "national_reference": "33278349",
-      "city": "Amsterdam",
+      "city": "AMSTERDAM",
       "last_update": "20260331000000000",
       "match_terms": [
         "Yapi Kredi Bank Nederland N.V.",
