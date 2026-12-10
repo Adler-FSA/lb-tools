@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-10T21:25:23Z",
+  "generated_at": "2026-12-10T22:31:30Z",
   "source_status": {
     "esma-casp": {
       "status": "available",
@@ -49,10 +49,10 @@
     },
     "eba-credit-institutions": {
       "status": "available",
-      "last_success": "2026-12-09T20:47:03Z",
-      "records": 3610,
+      "last_success": "2026-12-10T22:31:30Z",
+      "records": 3609,
       "dataset": "https://euclid.eba.europa.eu/register/api/search/entities",
-      "response_sha256": "761cad3708bb28e26523d7e06001c6b69bfc8427534dfc6cfb130ae7e4139081"
+      "response_sha256": "8c9f0fe5ef5161852084d355ed805b17f903f87b35446b23d08fbd8cfc38944f"
     }
   },
   "records": [
@@ -71556,7 +71556,7 @@
       "lei": "5493000UPYR7EEHN2R94",
       "national_reference": "5103061000",
       "city": "Kranj",
-      "last_update": "20260331000000000",
+      "last_update": "20261124000000000",
       "match_terms": [
         "GORENJSKA BANKA D.D., KRANJ",
         "5493000UPYR7EEHN2R94",
@@ -74175,40 +74175,6 @@
         "IKB Deutsche Industriebank Aktiengesellschaft",
         "PWEFG14QWWESISQ84C69",
         "104216"
-      ]
-    },
-    {
-      "id": "eba-credit-institutions-97aa6d9abf34757486",
-      "source_id": "eba-credit-institutions",
-      "region": "EU",
-      "type": "register",
-      "status": "authorized",
-      "name": "ILLIMITY BANK S.P.A.",
-      "aliases": [],
-      "domains": [],
-      "authority": "European Banking Authority / zuständige nationale Aufsicht",
-      "competent_authority_code": "IT_BI",
-      "country": "IT",
-      "date": "2019-04-05",
-      "last_status_date": "2019-04-05",
-      "authorization_history": [
-        "2019-04-05"
-      ],
-      "title": "EBA – Kreditinstitut",
-      "summary_de": "Offizieller Eintrag im EBA-Kreditinstitutsregister als Kreditinstitut. Die im EBA-Datensatz geführte Zulassungshistorie weist den Eintrag derzeit als aktiv aus. Das EBA-Register bündelt Angaben der zuständigen nationalen Aufsichtsbehörden; rechtlich maßgeblich bleiben die jeweiligen nationalen Register und Zuständigkeiten. Ein Registertreffer ist kein Gütesiegel für ein konkretes Angebot.",
-      "summary_en": "Official entry in the EBA credit institutions register as a credit institution. The authorisation history in the EBA dataset currently indicates an active entry. The EBA register consolidates information supplied by national competent authorities; the relevant national registers and competences remain legally authoritative. A register match is not a seal of approval for a specific offer.",
-      "source_url": "https://euclid.eba.europa.eu/register/cir/search",
-      "source_dataset": "https://euclid.eba.europa.eu/register/api/search/entities",
-      "entity_type": "CRD_CRE_INS",
-      "entity_code": "815600A029117B20DD63",
-      "lei": "815600A029117B20DD63",
-      "national_reference": "3395",
-      "city": "MILANO",
-      "last_update": "20260331000000000",
-      "match_terms": [
-        "ILLIMITY BANK S.P.A.",
-        "815600A029117B20DD63",
-        "3395"
       ]
     },
     {
