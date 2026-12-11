@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T22:27:18Z",
+  "generated_at": "2026-12-11T23:21:06Z",
   "source_status": {
     "esma-casp": {
       "status": "available",
@@ -49,10 +49,10 @@
     },
     "eba-credit-institutions": {
       "status": "available",
-      "last_success": "2026-12-10T22:31:30Z",
+      "last_success": "2026-12-11T23:21:06Z",
       "records": 3609,
       "dataset": "https://euclid.eba.europa.eu/register/api/search/entities",
-      "response_sha256": "8c9f0fe5ef5161852084d355ed805b17f903f87b35446b23d08fbd8cfc38944f"
+      "response_sha256": "b9f4725ce1eb8a51367130d8aef7b50d123653eedd5bbc508f4419645b5c3d64"
     }
   },
   "records": [
@@ -48518,7 +48518,7 @@
       "region": "EU",
       "type": "register",
       "status": "authorized",
-      "name": "Barclays Bank Ireland plc",
+      "name": "Barclays Europe SE",
       "aliases": [],
       "domains": [],
       "authority": "European Banking Authority / zuständige nationale Aufsicht",
@@ -48539,9 +48539,9 @@
       "lei": "2G5BKIC2CB69PRJH1W31",
       "national_reference": "396330",
       "city": "Dublin",
-      "last_update": "20260331000000000",
+      "last_update": "20261123000000000",
       "match_terms": [
-        "Barclays Bank Ireland plc",
+        "Barclays Europe SE",
         "2G5BKIC2CB69PRJH1W31",
         "396330"
       ]
