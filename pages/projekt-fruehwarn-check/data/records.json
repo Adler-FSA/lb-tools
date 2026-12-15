@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-14T23:31:19Z",
+  "generated_at": "2026-12-15T01:28:01Z",
   "source_status": {
     "esma-casp": {
       "status": "available",
@@ -49,10 +49,10 @@
     },
     "eba-credit-institutions": {
       "status": "available",
-      "last_success": "2026-12-13T21:25:15Z",
-      "records": 3609,
+      "last_success": "2026-12-15T01:28:01Z",
+      "records": 3607,
       "dataset": "https://euclid.eba.europa.eu/register/api/search/entities",
-      "response_sha256": "b9f4725ce1eb8a51367130d8aef7b50d123653eedd5bbc508f4419645b5c3d64"
+      "response_sha256": "e67d7e10c25ce27933ba838a47cf14f2d2a24657797967503e0ed2d3e124b05f"
     }
   },
   "records": [
@@ -29896,40 +29896,6 @@
       ]
     },
     {
-      "id": "eba-credit-institutions-431f386bf32880f687",
-      "source_id": "eba-credit-institutions",
-      "region": "EU",
-      "type": "register",
-      "status": "authorized",
-      "name": "Bank BPH S.A.",
-      "aliases": [],
-      "domains": [],
-      "authority": "European Banking Authority / zuständige nationale Aufsicht",
-      "competent_authority_code": "PL_PFSA",
-      "country": "PL",
-      "date": "2019-11-29",
-      "last_status_date": "2019-11-29",
-      "authorization_history": [
-        "2019-11-29"
-      ],
-      "title": "EBA – Kreditinstitut",
-      "summary_de": "Offizieller Eintrag im EBA-Kreditinstitutsregister als Kreditinstitut. Die im EBA-Datensatz geführte Zulassungshistorie weist den Eintrag derzeit als aktiv aus. Das EBA-Register bündelt Angaben der zuständigen nationalen Aufsichtsbehörden; rechtlich maßgeblich bleiben die jeweiligen nationalen Register und Zuständigkeiten. Ein Registertreffer ist kein Gütesiegel für ein konkretes Angebot.",
-      "summary_en": "Official entry in the EBA credit institutions register as a credit institution. The authorisation history in the EBA dataset currently indicates an active entry. The EBA register consolidates information supplied by national competent authorities; the relevant national registers and competences remain legally authoritative. A register match is not a seal of approval for a specific offer.",
-      "source_url": "https://euclid.eba.europa.eu/register/cir/search",
-      "source_dataset": "https://euclid.eba.europa.eu/register/api/search/entities",
-      "entity_type": "CRD_CRE_INS",
-      "entity_code": "H8MIG1MMPR6JXUQVBM04",
-      "lei": "H8MIG1MMPR6JXUQVBM04",
-      "national_reference": "106",
-      "city": "Gdansk",
-      "last_update": "20251231000000000",
-      "match_terms": [
-        "Bank BPH S.A.",
-        "H8MIG1MMPR6JXUQVBM04",
-        "106"
-      ]
-    },
-    {
       "id": "eba-credit-institutions-ac6d8943046dd064bf",
       "source_id": "eba-credit-institutions",
       "region": "EU",
@@ -39321,7 +39287,7 @@
       "lei": "259400WA1J6IP93YGF60",
       "national_reference": "8872",
       "city": "Otmuchow",
-      "last_update": "20251231000000000",
+      "last_update": "20260930000000000",
       "match_terms": [
         "BANK SPOLDZIELCZY W OTMUCHOWIE",
         "BANK SPÓŁDZIELCZY W OTMUCHOWIE",
@@ -39580,7 +39546,7 @@
       "lei": "259400C6XX0GK1CX9U52",
       "national_reference": "8002",
       "city": "Piaseczno",
-      "last_update": "20251231000000000",
+      "last_update": "20260930000000000",
       "match_terms": [
         "BANK SPOLDZIELCZY W PIASECZNIE",
         "BANK SPÓŁDZIELCZY W PIASECZNIE",
@@ -64952,40 +64918,6 @@
       ]
     },
     {
-      "id": "eba-credit-institutions-a104153e745087ff10",
-      "source_id": "eba-credit-institutions",
-      "region": "EU",
-      "type": "register",
-      "status": "authorized",
-      "name": "Croatia banka d.d.",
-      "aliases": [],
-      "domains": [],
-      "authority": "European Banking Authority / zuständige nationale Aufsicht",
-      "competent_authority_code": "HR_HNB",
-      "country": "HR",
-      "date": "2013-07-01",
-      "last_status_date": "2013-07-01",
-      "authorization_history": [
-        "2013-07-01"
-      ],
-      "title": "EBA – Kreditinstitut",
-      "summary_de": "Offizieller Eintrag im EBA-Kreditinstitutsregister als Kreditinstitut. Die im EBA-Datensatz geführte Zulassungshistorie weist den Eintrag derzeit als aktiv aus. Das EBA-Register bündelt Angaben der zuständigen nationalen Aufsichtsbehörden; rechtlich maßgeblich bleiben die jeweiligen nationalen Register und Zuständigkeiten. Ein Registertreffer ist kein Gütesiegel für ein konkretes Angebot.",
-      "summary_en": "Official entry in the EBA credit institutions register as a credit institution. The authorisation history in the EBA dataset currently indicates an active entry. The EBA register consolidates information supplied by national competent authorities; the relevant national registers and competences remain legally authoritative. A register match is not a seal of approval for a specific offer.",
-      "source_url": "https://euclid.eba.europa.eu/register/cir/search",
-      "source_dataset": "https://euclid.eba.europa.eu/register/api/search/entities",
-      "entity_type": "CRD_CRE_INS",
-      "entity_code": "529900086UL2LKA05756",
-      "lei": "529900086UL2LKA05756",
-      "national_reference": "32247795989",
-      "city": "Zagreb",
-      "last_update": "20260916000000000",
-      "match_terms": [
-        "Croatia banka d.d.",
-        "529900086UL2LKA05756",
-        "32247795989"
-      ]
-    },
-    {
       "id": "eba-credit-institutions-4da509db1d675e3706",
       "source_id": "eba-credit-institutions",
       "region": "EU",
@@ -76301,7 +76233,7 @@
       "lei": "2594004O5HDPC57IYI20",
       "national_reference": "8350",
       "city": "Wejherowo",
-      "last_update": "20251231000000000",
+      "last_update": "20260930000000000",
       "match_terms": [
         "KASZUBSKI BANK SPOLDZIELCZY W WEJHEROWIE",
         "KASZUBSKI BANK SPÓŁDZIELCZY W WEJHEROWIE",
