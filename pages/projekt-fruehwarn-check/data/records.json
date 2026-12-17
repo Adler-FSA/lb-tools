@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-17T11:56:48Z",
+  "generated_at": "2026-12-17T12:55:29Z",
   "source_status": {
     "esma-casp": {
       "status": "available",
@@ -49,10 +49,10 @@
     },
     "eba-credit-institutions": {
       "status": "available",
-      "last_success": "2026-12-16T17:07:36Z",
-      "records": 3607,
+      "last_success": "2026-12-17T12:55:29Z",
+      "records": 3608,
       "dataset": "https://euclid.eba.europa.eu/register/api/search/entities",
-      "response_sha256": "093f5e8fd0a015e12a58746642a091d7726a12b7f628078ffb97d0364609335c"
+      "response_sha256": "3b459ba918833c0136ff99d06c05a5df918977bc665df3f0cf576c48393f5bd3"
     }
   },
   "records": [
@@ -33480,6 +33480,40 @@
         "Bank Audi France",
         "969500F3KYDJBFS4XM73",
         "18089"
+      ]
+    },
+    {
+      "id": "eba-credit-institutions-431f386bf32880f687",
+      "source_id": "eba-credit-institutions",
+      "region": "EU",
+      "type": "register",
+      "status": "authorized",
+      "name": "Bank BPH S.A.",
+      "aliases": [],
+      "domains": [],
+      "authority": "European Banking Authority / zuständige nationale Aufsicht",
+      "competent_authority_code": "PL_PFSA",
+      "country": "PL",
+      "date": "2019-11-29",
+      "last_status_date": "2019-11-29",
+      "authorization_history": [
+        "2019-11-29"
+      ],
+      "title": "EBA – Kreditinstitut",
+      "summary_de": "Offizieller Eintrag im EBA-Kreditinstitutsregister als Kreditinstitut. Die im EBA-Datensatz geführte Zulassungshistorie weist den Eintrag derzeit als aktiv aus. Das EBA-Register bündelt Angaben der zuständigen nationalen Aufsichtsbehörden; rechtlich maßgeblich bleiben die jeweiligen nationalen Register und Zuständigkeiten. Ein Registertreffer ist kein Gütesiegel für ein konkretes Angebot.",
+      "summary_en": "Official entry in the EBA credit institutions register as a credit institution. The authorisation history in the EBA dataset currently indicates an active entry. The EBA register consolidates information supplied by national competent authorities; the relevant national registers and competences remain legally authoritative. A register match is not a seal of approval for a specific offer.",
+      "source_url": "https://euclid.eba.europa.eu/register/cir/search",
+      "source_dataset": "https://euclid.eba.europa.eu/register/api/search/entities",
+      "entity_type": "CRD_CRE_INS",
+      "entity_code": "H8MIG1MMPR6JXUQVBM04",
+      "lei": "H8MIG1MMPR6JXUQVBM04",
+      "national_reference": "106",
+      "city": "Gdansk",
+      "last_update": "20261217000000000",
+      "match_terms": [
+        "Bank BPH S.A.",
+        "H8MIG1MMPR6JXUQVBM04",
+        "106"
       ]
     },
     {
