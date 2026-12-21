@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-21T13:35:14Z",
+  "generated_at": "2026-12-21T15:01:37Z",
   "source_status": {
     "esma-casp": {
       "status": "available",
@@ -49,10 +49,10 @@
     },
     "eba-credit-institutions": {
       "status": "available",
-      "last_success": "2026-12-20T12:04:37Z",
+      "last_success": "2026-12-21T15:01:37Z",
       "records": 3609,
       "dataset": "https://euclid.eba.europa.eu/register/api/search/entities",
-      "response_sha256": "d27889f70161fb547d2e8bc2f0d524b42b4ab0a1e1515807c2a069ac2953e2b6"
+      "response_sha256": "429da459b3db5908d77e617f0d19e3d2504298eb57cc5a36a844cfccd05e86f1"
     }
   },
   "records": [
