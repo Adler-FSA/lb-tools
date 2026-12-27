@@ -1,16 +1,16 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-27T11:27:48Z",
+  "generated_at": "2026-12-27T11:48:47Z",
   "source_status": {
     "esma-casp": {
       "status": "available",
-      "last_success": "2026-12-26T11:41:41Z",
+      "last_success": "2026-12-27T11:48:47Z",
       "records": 441,
       "dataset": "https://www.esma.europa.eu/sites/default/files/2024-12/CASPS.csv"
     },
     "esma-non-compliant": {
       "status": "available",
-      "last_success": "2026-12-26T11:41:41Z",
+      "last_success": "2026-12-27T11:48:47Z",
       "records": 726,
       "dataset": "https://www.esma.europa.eu/sites/default/files/2024-12/NCASP.csv"
     },
